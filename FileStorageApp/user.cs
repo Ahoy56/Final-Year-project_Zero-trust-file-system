@@ -1,0 +1,10 @@
+namespace FileStorageApp
+{
+    public class User
+    {
+        public string Username { get; set; }
+        public string Password { get; set; }
+        public string Role { get; set; }
+    }
+}
+// This class represents a user with a username, password, and role.
